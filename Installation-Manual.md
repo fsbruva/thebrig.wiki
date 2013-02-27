@@ -1,14 +1,17 @@
-1. Install
-![Install Dialog](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/1.jpg?attachauth=ANoY7cokSqRCuhBP8Q0OEfZJ5p_ab9Kioqi4GfeVOps9moaQdRBpC5NfhLhLBEXzaQy4qeymm5a-eAfeEgP9uglVoutA94a--heHtdIFJ1NITCSDc_EihTmZLr0c0354VYhCguAjkHQXlArCe_pzrY1ZMPKk991JdA5XM2ywjrkMQ_O-uKJa4LaSw0reyWdsUYpLk717vVFCIVoWVDW3YybRADzeQeQVUdH_5Dipn3LG8nTJeXXa2FY%3D&attredirects=0)
+# 1. Install
+
+![Install Dialog](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/1.jpg?attachauth=ANoY7cqMtBW5euVNE4KI9aM6om855jZUlLUfQfr2ovOUTFcoyxHHCZxmMWzZci7jBxvp7nFVwBTwkt-bBPRK0Yu1DIJd_QPLd86oKMhG_eHUmUs4gJ51WGmHytPB6zqUQRgYe9RpfNRZHzfGVBPx_Kc_eA3UW7H4I1zFJvFdGo1ayjqAL9FNNBFZxlT4FmypQZ3cDlkULhSYxcZHF5DvPf9JZi5H0GtWmgRkJJWpDUYtJ3cLx4CHd0s%3D&attredirects=0)
 
 2.  New tab in menu
 
+![Menu](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/2.jpg?attachauth=ANoY7cqMtBW5euVNE4KI9aM6om855jZUlLUfQfr2ovOUTFcoyxHHCZxmMWzZci7jBxvp7nFVwBTwkt-bBPRK0Yu1DIJd_QPLd86oKMhG_eHUmUs4gJ51WGmHytPB6zqUQRgYe9RpfNRZHzfGVBPx_Kc_eA3UW7H4I1zFJvFdGo1ayjqAL9FNNBFZxlT4FmypQZ3cDlkULhSYxcZHF5DvPf9JZi5H0GtWmgRkJJWpDUYtJ3cLx4CHd0s%3D&attredirects=0)
 
 3. Prompt for confirm install
 
-
+![Confirm](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/4.png?attachauth=ANoY7cqMtBW5euVNE4KI9aM6om855jZUlLUfQfr2ovOUTFcoyxHHCZxmMWzZci7jBxvp7nFVwBTwkt-bBPRK0Yu1DIJd_QPLd86oKMhG_eHUmUs4gJ51WGmHytPB6zqUQRgYe9RpfNRZHzfGVBPx_Kc_eA3UW7H4I1zFJvFdGo1ayjqAL9FNNBFZxlT4FmypQZ3cDlkULhSYxcZHF5DvPf9JZi5H0GtWmgRkJJWpDUYtJ3cLx4CHd0s%3D&attredirects=0)
 
 4. Config page
+
 
 
 5.   Go to download binaries.. Push Query
