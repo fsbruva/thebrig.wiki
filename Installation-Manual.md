@@ -1,10 +1,9 @@
 # 1. Install
 
-![Install Dialog](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/1.jpg?attachauth=ANoY7cqMtBW5euVNE4KI9aM6om855jZUlLUfQfr2ovOUTFcoyxHHCZxmMWzZci7jBxvp7nFVwBTwkt-bBPRK0Yu1DIJd_QPLd86oKMhG_eHUmUs4gJ51WGmHytPB6zqUQRgYe9RpfNRZHzfGVBPx_Kc_eA3UW7H4I1zFJvFdGo1ayjqAL9FNNBFZxlT4FmypQZ3cDlkULhSYxcZHF5DvPf9JZi5H0GtWmgRkJJWpDUYtJ3cLx4CHd0s%3D&attredirects=0)
 
 2.  New tab in menu
 
-![Menu](https://f9cbc436-a-62cb3a1a-s-sites.googlegroups.com/site/aganimkarmiel/home/free-time/jails/2.jpg?attachauth=ANoY7cqMtBW5euVNE4KI9aM6om855jZUlLUfQfr2ovOUTFcoyxHHCZxmMWzZci7jBxvp7nFVwBTwkt-bBPRK0Yu1DIJd_QPLd86oKMhG_eHUmUs4gJ51WGmHytPB6zqUQRgYe9RpfNRZHzfGVBPx_Kc_eA3UW7H4I1zFJvFdGo1ayjqAL9FNNBFZxlT4FmypQZ3cDlkULhSYxcZHF5DvPf9JZi5H0GtWmgRkJJWpDUYtJ3cLx4CHd0s%3D&attredirects=0)
+![New Menu Tab](https://sites.google.com/site/aganimkarmiel/home/free-time/jails/2.jpg?attredirects=0)
 
 3. Prompt for confirm install
 
