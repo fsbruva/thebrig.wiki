@@ -1,0 +1,1 @@
+Copyright 2015 under the Apache 2.0 license by Matthew Kempe and Alexy Kruglov
