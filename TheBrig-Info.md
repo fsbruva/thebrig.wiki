@@ -1,5 +1,5 @@
 ## Basic Premise
-TheBrig is a webgui manager for jails that uses PHP to perform the jail management tasks at the commandline. This is very similar to the rest of Nas4Free, which also uses PHP to carry out administrative tasks on the host OS. Also like Nas4Free, certain functional and design choices had to be made, as creating a GUI to deal with all the multitude of options available at the commandline is impossible. I apologize if I made a choice that you didn't agree with. PM me and we can discuss it.
+TheBrig is a webgui manager for jails that uses PHP to perform the jail management tasks at the commandline. This is very similar to the rest of Nas4Free, which also uses PHP to carry out administrative tasks on the host OS. Also like Nas4Free, certain functional and design choices had to be made, as creating a GUI to deal with all the multitude of options available at the commandline is impossible. I apologize if we made a choice that you didn't agree with. Submit a pull request and we cna discuss it.
 
 TheBrig supports the following tasks:
 * Backing up the filesystems of existing jails created with other methods (mostly via the commandline following the Nas4Free wiki)
