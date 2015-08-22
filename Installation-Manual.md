@@ -3,10 +3,9 @@ The first step to installing TheBrig is to download the install script. We will 
 
 1. Access the Nas4Free Webgui. 
 2. Open "Advanced/Command" 
-    
-    fetch -o /tmp/thebrig_install.sh https://github.com/fsbruva/thebrig/raw/working/thebrig_install.sh
-    chmod a+x /tmp/thebrig_install.sh
-    /bin/sh /tmp/thebrig_install.sh /mnt/tank/thebrig 
+     fetch -o /tmp/thebrig_install.sh https://github.com/fsbruva/thebrig/raw/working/thebrig_install.sh
+     chmod a+x /tmp/thebrig_install.sh
+     /bin/sh /tmp/thebrig_install.sh /mnt/tank/thebrig 
 
 In the above example, the pages for the webgui extension and jail configuration will be installed to /mnt/tank/thebrig. If the folder specified does not exist, it will be created.
 The last step  will take a few seconds (or minutes...). You'll hopefully see something like this:
