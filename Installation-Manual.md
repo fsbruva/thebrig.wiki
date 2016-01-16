@@ -14,7 +14,7 @@ The first step to installing TheBrig is to download the install script. We will 
 
    The third command installs the files necessary for TheBrig to the location "/mnt/tank/thebrig"
 
-   `/bin/sh /tmp/thebrig_install.sh /mnt/tank/thebrig`
+   `/bin/sh /tmp/thebrig_install.sh /mnt/tank/thebrig &`
 
 If the folder specified does not exist, it will be created.
 The last step  will take a few seconds (or minutes...). You'll hopefully see something like this:
